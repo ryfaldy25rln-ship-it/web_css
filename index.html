@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Diri Minimalis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* === VARIABLES & BASE === */
+        :root {
+            --bg-dark: #0f1012; 
+            --text-light: #e0e0e0; 
+            --accent-blue: #00ffff; 
+            --card-bg: rgba(30, 30, 35, 0.6); 
+            --secondary-text: #aaa; 
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* === DATA CARD STYLING === */
+        .profile-container {
+            width: 90%;
+            max-width: 600px;
+            padding: 40px;
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            border: 1px solid rgba(0, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+        }
+
+        h1 {
+            font-size: 2.2em;
+            color: var(--accent-blue);
+            margin-bottom: 30px;
+            border-bottom: 2px solid rgba(0, 255, 255, 0.3);
+            padding-bottom: 10px;
+            text-align: center;
+        }
+
+        /* === DATA LIST STYLING (Untuk Nama, Alamat, TTL) === */
+        .data-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .data-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .data-list li:last-child {
+            border-bottom: none;
+        }
+
+        .data-label {
+            color: var(--secondary-text);
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            width: 40%;
+            font-size: 0.9em;
+        }
+
+        .data-value {
+            color: #fff;
+            font-weight: 600;
+            width: 60%;
+            text-align: right;
+            font-size: 1.1em;
+            line-height: 1.4;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <h1>DATA DIRI PRIBADI</h1>
+        
+        <ul class="data-list">
+            
+            <li>
+                <span class="data-label">Nama Lengkap</span>
+                <span class="data-value">RIFALDI NASARU</span>
+            </li>
+            
+            <li>
+                <span class="data-label">Alamat Tinggal</span>
+                <span class="data-value">PANIKI2 ,PERUM SALAK No. 16, MANADO</span>
+            </li>
+            
+            <li>
+                <span class="data-label">Tempat, Tgl Lahir</span>
+                <span class="data-value">KALUMBANGAN, 16 Agustus 2004</span>
+            </li>
+            
+            <li>
+                <span class="data-label">Profesi</span>
+                <span class="data-value">MAHASISWA</span>
+            </li>
+            
+        </ul>
+        
+    </div>
+
+</body>
+</html>
